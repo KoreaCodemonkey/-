@@ -233,14 +233,15 @@
     import { getStorage, ref, uploadBytes, getDownloadURL, deleteObject } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-storage.js';
 
     // 1. 본인 Firebase Console -> 프로젝트 설정 -> 내 앱에서 복사해 넣으세요.
-    const FIREBASE_CONFIG = {
-      apiKey: '',
-      authDomain: '',
-      projectId: '',
-      storageBucket: '',
-      messagingSenderId: '',
-      appId: ''
-    };
+  const firebaseConfig = {
+  apiKey: "AIzaSyCnZBAPZ9ZvsX_CyT6KoxZ1yJyvDncZgeg",
+  authDomain: "huhak-36980.firebaseapp.com",
+  projectId: "huhak-36980",
+  storageBucket: "huhak-36980.firebasestorage.app",
+  messagingSenderId: "101116854474",
+  appId: "1:101116854474:web:2da29b82003286c9eb7433",
+  measurementId: "G-6YDWHP2FG0"
+};
 
     const STORAGE_KEY = 'campusCapsuleReframe_v1';
     const demoCapsule = { id:'sample-capsule', title:'해군 입대 후 체크리스트', course:'회로이론 2', gapType:'군 입대', startDate:'2026-12-01', returnDate:'2027-03-01', summary:'라플라스 변환으로 미분방정식을 대수방정식으로 바꾸어 회로의 과도응답을 구한다.', comment:'복학했을 때 초기조건 처리와 페이저 각도 부호를 꼭 다시 봐라.', links:[], files:[], createdAt:'2026-12-01', openedAt:null, demo:true };
